@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # RTL Loan Sizer & Pricer: Fix-and-Flip, Bridge & Construction Loan Calculator Excel Template
 
 <img width="1245" height="1209" alt="RTL Loan Sizer and Pricer Excel Dashboard Preview" src="https://github.com/user-attachments/assets/856c2ddf-16a5-4212-a162-b3e82ab67dcc" />
