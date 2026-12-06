@@ -13,14 +13,12 @@
 
 ### Try Free in Your Browser — Or Own the Private Offline Excel Engine Forever
 
-Test a live scenario right now in your browser, inspect all 5 tabs in Google Sheets, or unlock the reusable **100% offline Excel workbook** with a **one-time purchase** (zero monthly LOS subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
+Test a live scenario right now in your browser, or unlock the reusable **100% offline Excel workbook** with a **one-time purchase** (zero monthly LOS subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
 
 - 🌐 **[Launch the Free Browser-Based RTL Loan Calculator](https://hyvoid.github.io/RTL_Loan_Sizer_Pricer/)**
   No signup. No installation. Run an instant fix-and-flip, bridge, or rehab loan sizing check right in your browser.
 - 📥 **[Get the Reusable Offline RTL Loan Sizer & Pricer Excel Template (.XLSX) — One-Time Purchase](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-transitional-loan)**
   Customize your own FICO/leverage buy-rate grids, protect confidential pricing rules offline, save unlimited deal quotes, and print client-ready term sheets. *30-day money-back guarantee.*
-- 👀 **[Inspect the 5-Tab Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1n-H2iiCJEFqjxEVYOsrszDOUnHgPuGLR/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-  Preview every worksheet, dropdown validation rule, and quote output before buying. *(Note: Google Sheets preview may display occasional `#NAME?` compatibility warnings that do not occur when opened in Microsoft Excel.)*
 
 > 💡 *Screening a residential land subdivision or townhouse project before approaching a hard money lender? Check the land and build profit first with our **[Free ($0+) Real Estate Development Deal Screening Tool](https://github.com/HyVoid/real-estate-development-feasibility-excel)**, then bring your `PASS` deals here to size your bridge/construction loan and verify exact Cash-to-Close.*
 
